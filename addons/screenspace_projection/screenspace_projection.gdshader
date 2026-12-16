@@ -245,7 +245,7 @@ vec4 sample_anisotropic(
 
 	vec2 kernel_extent = abs(major_step_uv) * float(major_radius) + abs(minor_step_uv) * float(minor_radius);
 	bool need_check = !(all(greaterThanEqual(source_uv - kernel_extent, vec2(0.0)))
-	                 && all(lessThanEqual(source_uv + kernel_extent, vec2(1.0))));
+					 && all(lessThanEqual(source_uv + kernel_extent, vec2(1.0))));
 
 	vec4 minor_sum = vec4(0.0);
 	float minor_wsum = 0.0;

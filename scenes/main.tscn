@@ -44,6 +44,7 @@ outline_color = Color(0, 0, 0, 1)
 [node name="Projection" parent="." unique_id=1708432616 instance=ExtResource("1_4c57u")]
 environment = SubResource("Environment_272bh")
 attributes = SubResource("CameraAttributesPhysical_jyhfs")
+fov = 170.4727
 
 [node name="Level0" parent="Projection/ProjectionInput" parent_id_path=PackedInt32Array(1708432616, 1493971111) index="0" unique_id=314479356 instance=ExtResource("3_sugp2")]
 

@@ -560,10 +560,10 @@ mesh = SubResource("QuadMesh_sdod8")
 [node name="door-rotate-square-b2" parent="Hallway/MeshInstance3D6" unique_id=715880181 instance=ExtResource("20_egpfq")]
 transform = Transform3D(-5.4639237e-08, 0, 1.25, 0, 1.25, 0, -1.25, 0, -5.4639237e-08, -0.56884, -2.5, 0)
 
-[node name="door" parent="Hallway/MeshInstance3D6/door-rotate-square-b2/door-rotate-square-b" parent_id_path=PackedInt32Array(715880181, 951803085) index="0" unique_id=45508409]
+[node name="door" parent="Hallway/MeshInstance3D6/door-rotate-square-b2/door-rotate-square-b" parent_id_path=PackedInt32Array(715880181, 1239034198) index="0" unique_id=1242813676]
 surface_material_override/0 = SubResource("StandardMaterial3D_wpa6y")
 
-[node name="handle" parent="Hallway/MeshInstance3D6/door-rotate-square-b2/door-rotate-square-b/door" index="0" unique_id=1214663768]
+[node name="handle" parent="Hallway/MeshInstance3D6/door-rotate-square-b2/door-rotate-square-b/door" index="0" unique_id=320696896]
 surface_material_override/0 = SubResource("StandardMaterial3D_wpa6y")
 
 [node name="MeshInstance3D7" type="MeshInstance3D" parent="Hallway" unique_id=1733725599]
@@ -574,10 +574,10 @@ mesh = SubResource("QuadMesh_sdod8")
 [node name="door-rotate-square-b2" parent="Hallway/MeshInstance3D7" unique_id=2044458263 instance=ExtResource("20_egpfq")]
 transform = Transform3D(-5.4639237e-08, 0, 1.25, 0, 1.25, 0, -1.25, 0, -5.4639237e-08, -0.56884, -2.5, 0)
 
-[node name="door" parent="Hallway/MeshInstance3D7/door-rotate-square-b2/door-rotate-square-b" parent_id_path=PackedInt32Array(2044458263, 951803085) index="0" unique_id=45508409]
+[node name="door" parent="Hallway/MeshInstance3D7/door-rotate-square-b2/door-rotate-square-b" parent_id_path=PackedInt32Array(2044458263, 1239034198) index="0" unique_id=1242813676]
 surface_material_override/0 = SubResource("StandardMaterial3D_wpa6y")
 
-[node name="handle" parent="Hallway/MeshInstance3D7/door-rotate-square-b2/door-rotate-square-b/door" index="0" unique_id=1214663768]
+[node name="handle" parent="Hallway/MeshInstance3D7/door-rotate-square-b2/door-rotate-square-b/door" index="0" unique_id=320696896]
 surface_material_override/0 = SubResource("StandardMaterial3D_wpa6y")
 
 [node name="MeshInstance3D5" type="MeshInstance3D" parent="Hallway" unique_id=993967430]

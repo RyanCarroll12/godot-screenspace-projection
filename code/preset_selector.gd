@@ -30,12 +30,13 @@ const PRESETS := {
 	KEY_2: {"id": 2, "name": "Rectilinear | FOV 150", "fov": 150.0, "mode": 0, "strength": 0.0,  "fill": 1.0, "panini_s": 0.0},
 
 	KEY_3: {"id": 3, "name": "Panini | FOV 90 | strength = 0.3333", "fov": 90.0,  "mode": 1, "strength": 0.3333, "fill": 1.0, "panini_s": 0.0},
-	KEY_4: {"id": 4, "name": "Panini | FOV 150 | strength = 0.5", "fov": 150.0, "mode": 1, "strength": 0.5, "fill": 1.0, "panini_s": 0.0},
-	KEY_5: {"id": 5, "name": "Panini | FOV 150 | strength = 0.2", "fov": 150.0,  "mode": 1, "strength": 0.2, "fill": 1.0, "panini_s": 0.0},
+	KEY_4: {"id": 4, "name": "Panini | FOV 150 | strength = 0.2", "fov": 150.0, "mode": 1, "strength": 0.2, "fill": 1.0, "panini_s": 0.0},
+	KEY_5: {"id": 5, "name": "Panini | FOV 150 | strength = 0.5", "fov": 150.0,  "mode": 1, "strength": 0.5, "fill": 1.0, "panini_s": 0.0},
+	KEY_6: {"id": 5, "name": "Panini | FOV 150 | strength = 1.0", "fov": 150.0,  "mode": 1, "strength": 1.0, "fill": 1.0, "panini_s": 0.0},
 
-	KEY_6: {"id": 6, "name": "Fisheye (Stereo) | FOV 150", "fov": 150.0, "mode": 3, "strength": 1.0, "fill": 0.0, "panini_s": 0.0},
-	KEY_7: {"id": 7, "name": "Fisheye (Equisolid) | FOV 150", "fov": 150.0, "mode": 4, "strength": 1.0, "fill": 0.0, "panini_s": 0.0},
-	KEY_8: {"id": 8, "name": "Equirectangular | FOV 150", "fov": 150.0, "mode": 2, "strength": 1.0, "fill": 0.0, "panini_s": 0.0},
+	KEY_7: {"id": 6, "name": "Fisheye (Stereo) | FOV 150", "fov": 150.0, "mode": 3, "strength": 1.0, "fill": 0.0, "panini_s": 0.0},
+	KEY_8: {"id": 7, "name": "Fisheye (Equisolid) | FOV 150", "fov": 150.0, "mode": 4, "strength": 1.0, "fill": 0.0, "panini_s": 0.0},
+	KEY_9: {"id": 8, "name": "Equirectangular | FOV 150", "fov": 150.0, "mode": 2, "strength": 1.0, "fill": 0.0, "panini_s": 0.0},
 }
 
 func _ready() -> void:
